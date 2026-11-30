@@ -1,0 +1,14 @@
+{
+  "name": "achou",
+  "version": "1.0.0",
+  "description": "Achou! Sistema web de achados e perdidos para a comunidade universitária (MVP)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --no-warnings src/servidor.js",
+    "seed": "node --no-warnings src/seed.js",
+    "test": "node --no-warnings --test testes/api.test.js",
+    "poc": "node --no-warnings poc/poc.mjs"
+  },
+  "engines": { "node": ">=22.13" }
+}
